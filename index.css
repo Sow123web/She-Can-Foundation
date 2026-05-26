@@ -1,0 +1,55 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+.web-container{
+    min-height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.heading{
+    text-align: center;
+    padding:20px;
+}
+
+.subheading{
+    text-align: center;
+    padding:10px;
+}
+
+.about{
+    padding: 20px;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.image{
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.button{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.footer{
+    text-align: center;
+    padding: 35px;
+    background-color: #333;
+    color: white;
+}
+
+.footer h3{
+    margin-bottom: 10px;
+}
